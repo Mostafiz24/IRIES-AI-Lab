@@ -1,6 +1,5 @@
-# IRIES Lab Website
+The Intelligent Robotics, IoT, Embedded Systems and AI Research Laboratory (IRIES-AI Lab) is a multidisciplinary research laboratory dedicated to advancing next-generation intelligent technologies through the integration of Robotics, Internet of Things (IoT), Embedded Systems, Artificial Intelligence (AI), and Autonomous Cyber-Physical Systems. The laboratory serves as a collaborative platform for researchers, faculty members, and students to develop innovative solutions that address real-world challenges across industry, healthcare, agriculture, transportation, smart cities, and sustainable development.
 
-Open index.html locally or publish to GitHub Pages.
+At IRIES-AI Lab, we conduct both fundamental and applied research in intelligent robotic systems, smart connected devices, embedded computing, machine learning, computer vision, natural language processing, and large language models (LLMs). Our research emphasizes the seamless integration of intelligent algorithms with embedded hardware and IoT infrastructures to create autonomous, efficient, secure, and scalable systems.
 
-Suggested pages:
-about.html research.html projects.html publications.html members.html facilities.html datasets.html software.html news.html gallery.html opportunities.html contact.html
+Our research spans the complete lifecycle of intelligent system development—from system design, modeling and simulation, embedded hardware development, sensor integration, communication protocols, and edge computing to system testing, validation, deployment, and performance optimization.
